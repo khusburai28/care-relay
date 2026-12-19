@@ -24,3 +24,9 @@ web/android/app/google-services.json
 .claude/
 CLAUDE.md
 AGENTS.md
+.env
+.env.*
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
